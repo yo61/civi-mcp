@@ -14,3 +14,6 @@ pnpm-lock.yaml
 docs/
 knowledge/
 notes/
+
+# Local review artefacts, ignored by a global gitignore that oxfmt does not read.
+.lastlight/
