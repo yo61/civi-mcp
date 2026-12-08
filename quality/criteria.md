@@ -13,7 +13,7 @@
 
 **Source:** CI `lint` job; knowledge/dependencies F4
 
-**Last triggered:** 2026-11-17
+**Last triggered:** 2026-12-08
 
 ## Code
 
@@ -27,4 +27,4 @@
 
 **Source:** knowledge/dependencies F1
 
-**Last triggered:** never
+**Last triggered:** 2026-12-08

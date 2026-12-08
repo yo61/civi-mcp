@@ -76,8 +76,9 @@ PRs: fix it in one lockfile PR on `main`, then `@dependabot rebase` each
 PR.
 
 When the vulnerable package is transitive and its patched version sits
-inside the parent's declared range, `pnpm update --depth Infinity <pkg>`
-re-resolves it without `overrides`. Expect a few unrelated patch bumps
+inside the parent's declared range, `pnpm update <pkg>` re-resolves it
+without `overrides` (pnpm 11 needs no `--depth` flag for a transitive
+package). Expect a few unrelated patch bumps
 from the re-resolve; read the lockfile diff's package keys before
 committing.
 
@@ -86,4 +87,5 @@ Dev-only advisories (vite under vitest, node-forge/tmp/zod under
 `pnpm audit` without `--prod` to see them.
 
 **Confirmed:** 2026-11-17, PR #54 (hono / @hono/node-server under
-`@modelcontextprotocol/sdk`, blocking #51–#53).
+`@modelcontextprotocol/sdk`, blocking #51–#53); 2026-12-08, PR #65
+(cross-spawn under `@modelcontextprotocol/sdk`, blocking #62–#64).
