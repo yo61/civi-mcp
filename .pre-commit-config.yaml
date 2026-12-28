@@ -35,10 +35,16 @@ repos:
         always_run: true
         stages: [manual]
 
-  - repo: https://github.com/jdx/jactionlint
-    rev: a802612e0846e690cda57bfdd3113b53cf4683a2 # frozen: v2.7.2
+  # arbitre publishes no hooks of its own; prek installs this PyPI pin.
+  - repo: local
     hooks:
-      - id: jactionlint
+      - id: arbitre
+        name: Lint GitHub Actions files
+        entry: arbitre
+        language: python
+        additional_dependencies: [arbitre==3.1.0]
+        types: [yaml]
+        files: ^(\.github/workflows/|\.github/dependabot\.ya?ml$|(.*/)?action\.ya?ml$)
 
   - repo: https://github.com/DavidAnson/markdownlint-cli2
     rev: f9ea9a3fc0aa417e7aa0eef0d2477acbc75278c3 # frozen: v0.25.0
